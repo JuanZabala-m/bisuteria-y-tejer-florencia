@@ -1,0 +1,470 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#d7e8ff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    width:100%;
+    height:110px;
+
+    background:#c68ce8;
+
+    border-bottom-left-radius:70px;
+    border-bottom-right-radius:70px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 50px;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+.logo-cuadro{
+
+    width:45px;
+    height:45px;
+
+    background:white;
+
+    border-radius:10px;
+
+}
+
+.logo h1{
+
+    color:white;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   CONTENEDOR
+=========================== */
+
+.contenedor{
+
+    width:100%;
+    min-height:calc(100vh - 110px);
+
+    background:#82dce8;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:80px;
+
+    padding:50px;
+
+}
+
+/* ===========================
+   LADO IZQUIERDO
+=========================== */
+
+.lado-izquierdo{
+
+    width:45%;
+
+    text-align:center;
+
+}
+
+.lado-izquierdo h2{
+
+    font-size:58px;
+
+    margin-bottom:30px;
+
+    color:#222;
+
+    line-height:1.2;
+
+}
+
+.lado-izquierdo img{
+
+    width:90%;
+
+    max-width:520px;
+
+    border-radius:30px;
+
+    background:white;
+
+    padding:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+/* ===========================
+   CAJA REGISTRO
+=========================== */
+
+.register-box{
+
+    width:470px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.register-box h2{
+
+    text-align:center;
+
+    color:#7b2cbf;
+
+    margin-bottom:30px;
+
+    font-size:32px;
+
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.fila{
+
+    margin-bottom:18px;
+
+}
+
+.campo{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.campo label{
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+    color:#444;
+
+}
+
+.campo input,
+.campo select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:2px solid #ddd;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.campo input:focus,
+.campo select:focus{
+
+    border-color:#b5179e;
+
+    box-shadow:0 0 8px rgba(181,23,158,.2);
+
+}
+
+.campo small{
+
+    color:red;
+
+    margin-top:5px;
+
+}
+
+/* ===========================
+   TERMINOS
+=========================== */
+
+.terminos{
+
+    margin:20px 0;
+
+}
+
+.terminos label{
+
+    font-size:15px;
+
+    color:#444;
+
+}
+
+.terminos input{
+
+    margin-right:8px;
+
+}
+
+/* ===========================
+   BOTON
+=========================== */
+
+.btn-register{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#c68ce8;
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn-register:hover{
+
+    background:#a55fd0;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   LINK LOGIN
+=========================== */
+
+.login-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:15px;
+
+}
+
+.login-link a{
+
+    color:#7b2cbf;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+    .contenedor{
+
+        flex-direction:column;
+
+        gap:40px;
+
+    }
+
+    .lado-izquierdo{
+
+        width:100%;
+
+    }
+
+    .lado-izquierdo h2{
+
+        font-size:42px;
+
+    }
+
+    .register-box{
+
+        width:95%;
+
+        max-width:500px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    header{
+
+        justify-content:center;
+
+        padding:0;
+
+    }
+
+    .logo h1{
+
+        font-size:28px;
+
+    }
+
+    .lado-izquierdo h2{
+
+        font-size:34px;
+
+    }
+
+    .register-box{
+
+        padding:25px;
+
+    }
+
+}
+/*======================
+    MODAL
+======================*/
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.5);
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.modal-contenido{
+
+    width:700px;
+
+    max-width:95%;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+.modal h2{
+
+    text-align:center;
+
+    color:#7b2cbf;
+
+    margin-bottom:20px;
+
+}
+
+.texto{
+
+    height:300px;
+
+    overflow-y:auto;
+
+    border:1px solid #ddd;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+}
+
+#aceptarTerminos{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    background:#c68ce8;
+
+    color:white;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
+
+.btn-terminos{
+
+    width:100%;
+
+    margin-bottom:15px;
+
+    padding:12px;
+
+    background:#82dce8;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
